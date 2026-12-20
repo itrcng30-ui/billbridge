@@ -1,0 +1,5 @@
+# Native PDF text extraction. Windows OCR is supplied by the operating system.
+pypdf==6.21.0
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+pywin32==312; sys_platform == "win32"

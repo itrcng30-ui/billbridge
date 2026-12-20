@@ -1,0 +1,25 @@
+# Local accounting information and generated files
+user_data/
+*.pdf
+*.csv
+*.xlsx
+*.xls
+*.xml
+*.json
+*.jsonl
+*.sqlite*
+*.db
+*.log
+*.bak
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.eml
+*.msg
+.env*
+__pycache__/
+*.py[cod]
+.venv/
+.build/
+dist/
